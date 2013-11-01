@@ -93,3 +93,11 @@ git clone https://github.com/piece/stagehand-fsm.git
 ### Support
 
 If you find a bug or have a question, or want to request a feature, create an issue or pull request for it on [Issues](https://github.com/piece/stagehand-fsm/issues).
+
+### Copyright
+
+Copyright (c) 2006-2008, 2011-2013 KUBO Atsuhiro &lt;kubo@iteman.jp&gt;, All rights reserved.
+
+### License
+
+[The BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause)
