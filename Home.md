@@ -1,3 +1,5 @@
+## Stagehand_FSM - A finite state machine
+
 Stagehand_FSM is a [finite state machine](https://en.wikipedia.org/wiki/Finite-state_machine) (FSM).
 
 Manual state management makes code complex, decreases intentionality. By using Stagehand_FSM, state management code can be declaratively represented in the form of FSM. This makes code simpler, increases intentionality.
@@ -24,7 +26,7 @@ $stateMachine->triggerEvent('pass');
 echo $stateMachine->getCurrentState()->getStateID() . PHP_EOL; // "locked"
 ```
 
-## Features
+### Features
 
 * Activities (Do Actions)
 * Entry Actions
@@ -35,11 +37,11 @@ echo $stateMachine->getCurrentState()->getStateID() . PHP_EOL; // "locked"
 * Final State
 * User-Defined Payload
 
-## Requirements
+### Requirements
 
 * PHP 5.3.2 or greater
 
-## Installation
+### Installation
 
 | **Package** | **Version** | **Stability** | **Release Date** | **License** | |
 |-------------------|-----------|--------|------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------|
@@ -47,7 +49,7 @@ echo $stateMachine->getCurrentState()->getStateID() . PHP_EOL; // "locked"
 
 Stagehand_FSM can be installed using [Composer](http://getcomposer.org/) or [PEAR](http://pear.php.net/). The following sections explain how to install Stagehand_FSM.
 
-### Composer
+#### Composer
 
 First, add the dependency to **piece/stagehand-fsm** into your **composer.json** file as the following:
 
@@ -65,29 +67,29 @@ Second, update your dependencies as the following:
 composer update piece/stagehand-fsm
 ```
 
-### PEAR
+#### PEAR
 
 ```console
 pear config-set auto_discover 1
 pear install pear.piece-framework.com/Stagehand_FSM
 ```
 
-## Documentation
+### Documentation
 
 * [Release Notes](https://github.com/piece/stagehand-fsm/releases)
 
-## Source
+### Source
 
-### Browse Source Code
+#### Browse Source Code
 
 [Browse Source Code](https://github.com/piece/stagehand-fsm)
 
-### Git Access
+#### Git Access
 
 ```console
 git clone https://github.com/piece/stagehand-fsm.git
 ```
 
-## Support
+### Support
 
 If you find a bug or have a question, or want to request a feature, create an issue or pull request for it on [Issues](https://github.com/piece/stagehand-fsm/issues).
