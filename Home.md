@@ -5,7 +5,6 @@ A finite state machine
 [![Total Downloads](https://poser.pugx.org/piece/stagehand-fsm/downloads.png)](https://packagist.org/packages/piece/stagehand-fsm)
 [![Latest Stable Version](https://poser.pugx.org/piece/stagehand-fsm/v/stable.png)](https://packagist.org/packages/piece/stagehand-fsm)
 [![Latest Unstable Version](https://poser.pugx.org/piece/stagehand-fsm/v/unstable.png)](https://packagist.org/packages/piece/stagehand-fsm)
-[![Build Status](https://travis-ci.org/piece/stagehand-fsm.svg?branch=2.1)](https://travis-ci.org/piece/stagehand-fsm)
 
 Stagehand_FSM is a [finite state machine](https://en.wikipedia.org/wiki/Finite-state_machine).
 
@@ -54,20 +53,10 @@ echo $stateMachine->getCurrentState()->getStateID() . PHP_EOL; // "locked"
 
 `Stagehand_FSM` can be installed using [Composer](http://getcomposer.org/).
 
-First, add the dependency to `piece/stagehand-fsm` into your `composer.json` file as the following:
+Add the dependency to `piece/stagehand-fsm` into your `composer.json` file as the following:
 
-```json
-{
-    "require": {
-        "piece/stagehand-fsm": "2.1.*"
-    }
-}
 ```
-
-Second, update your dependencies as the following:
-
-```console
-composer update piece/stagehand-fsm
+composer require piece/stagehand-fsm "2.2.*"
 ```
 
 ## Documentation
@@ -92,7 +81,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2006-2008, 2011-2014 KUBO Atsuhiro, All rights reserved.
+Copyright (c) 2006-2008, 2011-2015 KUBO Atsuhiro, All rights reserved.
 
 ## License
 
