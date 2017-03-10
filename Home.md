@@ -47,9 +47,9 @@ echo $stateMachine->getCurrentState()->getStateID() . PHP_EOL; // "locked"
 
 ## Requirements
 
-* PHP `5.3.3` or greater
+* PHP `5.3.9` or greater
 * [Domain Kata](https://github.com/phpmentors-jp/domain-kata/wiki) `1.4.0` or greater
-* [Symfony EventDispatcher component](http://symfony.com/doc/current/components/event_dispatcher/index.html) `2.3.0` or greater
+* [Symfony EventDispatcher component](http://symfony.com/doc/current/components/event_dispatcher/index.html) `2.8.0` or greater
 
 ## Installation
 
@@ -60,13 +60,13 @@ Add the dependency to `piece/stagehand-fsm` into your `composer.json` file as th
 Stable version:
 
 ```
-composer require piece/stagehand-fsm "2.4.*"
+composer require piece/stagehand-fsm "2.5.*"
 ```
 
 Development version:
 
 ```
-composer require piece/stagehand-fsm "~2.5@dev"
+composer require piece/stagehand-fsm "~3.0@dev"
 ```
 
 ## Documentation
@@ -91,7 +91,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2006-2008, 2011-2015 KUBO Atsuhiro, All rights reserved.
+Copyright (c) 2006-2008, 2011-2017 KUBO Atsuhiro, All rights reserved.
 
 ## License
 
